@@ -11,3 +11,5 @@ Basic features:
 
 The functionallity and the way this gonna work still under definitions
 
+Index: 
+[Users](https://github.com/nperez9/api-auth/wiki/Users)
